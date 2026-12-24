@@ -1,6 +1,6 @@
 # Atlas Method
 
-> **v2 is being built in the open.** The method core on `master` is v2 machinery (constitutions, JSONL+CLI, session hook, adapters, watchdog, installer). The v1 method docs below remain current for v1 users until the rename-swap. Track progress at [issue #38](https://github.com/DamianBuilds-ai/atlas-method/issues/38).
+> **v2 is being built in the open.** The method core on `master` is v2 machinery (constitutions, JSONL+CLI, session hook, adapters, watchdog, installer). The v1 method docs below remain current for v1 users until the rename-swap. The plan is in [ROADMAP.md](ROADMAP.md).
 
 *Lean-by-design methodology for running your life through Claude Code.*
 
@@ -17,6 +17,8 @@ Install the plugin, run the init skill, and you have a working personal operatin
 <div align="center">
   <img src="assets/forest-model.svg" alt="Forest model diagram: CLAUDE.md is the always-loaded soil at the top, feeding three domains (A, B, C). Domain A expands into its trunk (DOMAIN.md), which branches into a QUEUE and HANDOFF plus two specialised leaf docs. A legend maps colours to soil, domain, trunk, branch and leaf." width="800" />
 </div>
+
+> **Long chats losing what you said early on?** [save-chat](https://github.com/DamianBuilds-ai/save-chat) saves your exact words and checked notes before `/compact`. It works on its own, with or without Atlas Method.
 
 ---
 
