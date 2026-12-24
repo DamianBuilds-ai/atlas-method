@@ -9,6 +9,7 @@ The format follows the spirit of Keep a Changelog, and the public track adheres 
 ## [Unreleased]
 
 ### Added
+- **`ROADMAP.md`**: the plan now lives on one page (Now, Next, Later). Plans were kept as open issues, which made them look like unfixed faults. Issues are now for bugs and for jobs being worked on.
 - **Claude Code plugin** at `plugins/atlas-method/` (plugin version `0.1.0`), installable via the marketplace catalog at the repository root. Ships three skills (`/atlas-method:atlas`, `/atlas-method:newbot`, `/atlas-method:atlas-init`), four manifest-wired lifecycle hooks, and five scaffold templates. Projected always-on context cost is about 165 tokens. Install is `claude plugin marketplace add DamianBuilds-ai/atlas-method` followed by `claude plugin install atlas-method@damianbuilds`. Verified end to end by a full install round trip, not by validation alone.
 - **`docs/FIELD-NOTES.md`**: a postmortem on six rules that were ratified, documented, and not in force, all surfaced in one week. They share a single root cause, a gap between a stated rule and an enforced one, and the document argues for enforcement that cannot silently disagree with its own documentation.
 - Migration guidance for users who installed by hand before the plugin existed, an uninstall section stating what does and does not get removed, and an updating section. Updating is two steps because the catalog and the installed plugin refresh separately.

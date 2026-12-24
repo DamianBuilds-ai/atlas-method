@@ -154,7 +154,9 @@ Detailed changes: [CHANGELOG.md](CHANGELOG.md).
 
 Atlas Method evolves through real use. If a rule earns its place by preventing a real failure, it belongs. If it is decoration, it does not.
 
-Open an issue to propose a methodology change, or a pull request against the skeleton, the docs, the templates, or the slash commands. Keep the lean-by-design spirit - every addition should pay for the context it costs.
+What is planned is in [ROADMAP.md](ROADMAP.md). Issues are for bugs and for jobs being worked on now.
+
+Open an issue to report a bug or propose a methodology change, or a pull request against the skeleton, the docs, the templates, or the slash commands. Keep the lean-by-design spirit - every addition should pay for the context it costs.
 
 ---
 
